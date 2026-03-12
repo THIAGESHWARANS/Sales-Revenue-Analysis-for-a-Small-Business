@@ -1,0 +1,21 @@
+Month,Month_Name,Product_Category,Revenue,Orders,Units
+1,January,Beauty,95740,145,364
+1,January,Books,98274,159,394
+1,January,Clothing,104747,163,421
+1,January,Electronics,125486,181,474
+1,January,Home Decor,105365,162,401
+2,February,Beauty,105193,158,410
+2,February,Books,91127,140,359
+2,February,Clothing,88080,141,370
+2,February,Electronics,94654,148,364
+2,February,Home Decor,98388,154,382
+3,March,Beauty,91230,145,363
+3,March,Books,99920,145,370
+3,March,Clothing,131556,176,476
+3,March,Electronics,94879,163,396
+3,March,Home Decor,115560,181,457
+4,April,Beauty,50168,75,206
+4,April,Books,53004,88,216
+4,April,Clothing,47400,59,153
+4,April,Electronics,51786,69,203
+4,April,Home Decor,39591,53,148
